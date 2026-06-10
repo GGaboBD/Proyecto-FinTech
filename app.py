@@ -13,6 +13,11 @@ class CLiente:
 
     def asignar_credito(self, credito):
         self.creditos.append(credito)
+    
+    def evaluar_riesgo(self):
+        if self.__ingresos > 1000:
+            return "Riesgo bajo - Aprobado"
+        return "Riesgo Alto - Rechazado"
 
 
 
